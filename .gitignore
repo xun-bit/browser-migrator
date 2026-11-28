@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build & packaging outputs
+dist-electron/
+dist-renderer/
+release/
+*.tsbuildinfo
+
+# Sensitive user data & test exports (NEVER commit!)
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+*.bm-tmp-*
+backups/
+exports/
+Local State
+Login Data
+History
+Web Data
+Favicons
+Bookmarks
+Preferences
+
+# Environment & secrets
+.env
+.env.*
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
